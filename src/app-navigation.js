@@ -7,29 +7,13 @@ export const navigation = [
     icon: "home",
   },
   {
-    text: "Examples",
-    icon: "folder",
-    items: [
-      {
-        text: "Tickets",
-        path: "/addTicket",
-      },
-      {
-        text: "Customerszz",
-        path: "/customer",
-      },
-      {
-        text: "Profile",
-        path: "/profile",
-      },
-      {
-        text: "Tasks",
-        path: "/tasks",
-      },
-      {
-        text: "Settings",
-        path: "/settings",
-      },
-    ],
+    icon: "home",
+    text: "Profile",
+    path: "/profile",
+  },
+  {
+    icon: "home",
+    text: "Settings",
+    path: "/settings",
   },
 ];
