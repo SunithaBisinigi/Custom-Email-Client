@@ -1,9 +1,8 @@
-import Settings from "./pages/setting/Settings";
 
 export const navigation = [
   {
     text: "Home",
-    path: "/home",
+    path: "/house",
     icon: "home",
   },
   {
