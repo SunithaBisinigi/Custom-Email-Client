@@ -1,15 +1,4 @@
-import {
-  HomePage,
-  TasksPage,
-  ProfilePage,
-  FormPage,
-  AddTicketPage,
-  CreateNewTicketPage,
-  TicketDetailPage,
-  SettingsPage,
-  CustomerPage,
-  AddCustomerPage,
-} from "./pages";
+import { HomePage, ProfilePage, SettingsPage } from "./pages";
 import { withNavigationWatcher } from "./contexts/navigation";
 
 const routes = [
